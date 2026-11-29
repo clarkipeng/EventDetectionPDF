@@ -182,5 +182,3 @@ gru hard results:
 [1]: https://github.com/menouarazib/eventdetector
 [2]: https://archive.physionet.org/physiobank/database/chbmit/
 
-
-By [Clark Peng](https://clarkipeng.github.io)
